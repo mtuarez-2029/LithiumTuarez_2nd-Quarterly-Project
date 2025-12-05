@@ -1,0 +1,239 @@
+/* BACKGROUND */
+body {
+    background-image: url("../images/Homebg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    image-rendering: crisp-edges;
+    margin: 0px;
+}
+
+/* LOGO */
+.logo {
+    width: 150px;
+    height: 130px;
+    display: block;
+}
+
+/* HEADER */
+header {
+    background-image: url("../images/headerpic.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+header img {
+    height: 60px;
+}
+
+header h1 {
+    color: darkblue;
+    margin: 0;
+    font-size: 50px;
+    font-family: "Times New Roman";
+    font-style: italic;
+    flex-grow: 1;
+    text-align: center;
+}
+
+/* RIGHT HEADER CONTENT */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* SEARCH BAR */
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: #cceafa;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.search-bar button {
+    background: darkblue;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background: gold;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background: #cceafa;
+    color: #000080;
+    padding: 6px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 160px;
+    border-radius: 8px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 10px 14px;
+    text-decoration: none;
+    display: block;
+    font-family: Georgia, serif;
+}
+
+.dropdown-content a:hover {
+    background-color: #cceafa;
+    color: white;
+}
+
+/* NAV */
+nav {
+    background-color: #cceafa;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb1 {
+    border: 2px solid white;
+    background-color: white;
+    color: blue;
+}
+
+.blue {
+    color: blue;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    padding: 60px;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero-left {
+    width: 55%;
+    background: rgba(255,255,255,0.55);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(4px);
+}
+
+.hero-left h1 {
+    font-size: 42px;
+    color: #003d80;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 22px;
+    color: #003d80;
+    font-family: "Georgia", serif;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+.intro-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1a1a1a;
+}
+
+.hero-buttons a {
+    background: #2877b8;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.hero-buttons a:hover {
+    background: #1f5f96;
+}
+
+/* FOOTER */
+footer {
+    margin-top: auto;
+    background: white;
+    color: #222;
+    padding: 25px 20px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+}
+
+footer a {
+    color: #0073e6;
+    text-decoration: none;
+    margin: 0 6px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer .label {
+    font-weight: 600;
+}
+
+footer .description {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+footer .copyright {
+    font-size: 12px;
+    opacity: 0.7;
+}

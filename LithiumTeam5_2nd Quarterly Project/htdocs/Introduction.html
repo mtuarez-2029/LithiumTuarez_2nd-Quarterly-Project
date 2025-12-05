@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ClimateChange</title>
+
+    <meta charset="UTF-8">
+    <meta name="author1" content="Alveah_Lamostre">
+    <meta name="author2" content="(Garrick_Polinar)">
+    <meta name="author3" content="(Marielle_Tuarez)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/Introduction.css">
+</head>
+
+<body>
+<header>
+    <img class="logo" src="../images/transparentlogo.png" alt="Logo">  
+    <h1>The Heartbeat of Climate Awareness</h1>
+    <div class="header-right">
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button>Go</button>
+        </div>
+
+        <div class="dropdown">
+            <button onclick="toggleDropdown()" class="dropbtn">Sources ▼</button>
+            <div id="myDropdown" class="dropdown-content">
+                <a href="https://www.un.org/en/climatechange/what-is-climate-change" download>Source 1</a>
+                <a href="https://science.nasa.gov/climate-change/" download>Source 2</a>
+                <a href="https://www.ipcc.ch/report/ar6/wg1/" download>Source 3</a>
+                <a href="https://blog.geohoney.com/climate-change-reasons-which-show-humans-cause-it" download>Source 4</a>
+                <a href="https://sentientmedia.org/how-does-agriculture-cause-deforestation/" download>Source 5</a>
+                <a href="https://science.nasa.gov/climate-change/causes/" download>Source 6</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<script>
+function toggleDropdown() {
+    document.getElementById("myDropdown").classList.toggle("show");
+}
+
+window.onclick = function(event) {
+    if (!event.target.matches('.dropbtn')) {
+        var dropdowns = document.getElementsByClassName("dropdown-content");
+        for (var i = 0; i < dropdowns.length; i++) {
+            dropdowns[i].classList.remove('show');
+        }
+    }
+}
+</script>
+
+<nav class="breadcrumb">
+  <a href="HomePage.html">Home</a>
+  <span>|</span>
+  <a class="blue" href="Introduction.html">What is Climate Change?</a>
+  <span>|</span>
+  <a href="cf.html">Causes & Effects</a>
+  <span>|</span>
+  <a href="myths.html">Myths & Hacks</a>
+  <span>|</span>
+  <a href="Lastp.html">Action Center</a>
+</nav>
+
+<div class="content">
+    <div class="box">
+      <h2>INTRODUCTION:</h2>
+      <p>
+        Climate change refers to long-term shifts in temperature and weather patterns. While natural processes can
+        influence the climate, the rapid changes happening today are primarily caused by human activities such as 
+        burning fossil fuels, agriculture, and deforestation (United Nations, 2023). NASA describes climate change 
+        as “significant changes in global temperatures and weather patterns over time,” with current warming trends 
+        being extremely likely caused by human activities since the 1950s (NASA, 2024). The IPCC states that 
+        human-induced greenhouse gas emissions have warmed the atmosphere, ocean, and land, resulting in widespread 
+        and rapid changes in the climate system (IPCC, 2021).
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>WHY TALK ABOUT IT?</h2>
+      <p>
+        Climate change is one of the most urgent global issues we face today because it affects everyone, regardless 
+        of age, country, or way of life. Its impacts reach our health, food supply, homes, environment, and future 
+        generations. Talking about climate change is important because awareness leads to understanding, and 
+        understanding leads to action. As climate change continues to intensify, scientists from organizations such 
+        as NASA and the United Nations (UN) report that the Earth is warming at a rate faster than at any other 
+        point in recorded human history. Raising awareness helps communities prepare, adapt, and participate in 
+        solutions to protect the planet for future generations.
+      </p>
+    </div>
+</div>
+
+<div>
+<center>
+    <video class="vid" controls>
+        <source src="../images/Video1.mp4" type="video/mp4">
+    </video>
+
+    <p class="box1">
+        Here’s a video about climate change, along with important information that will help deepen your understanding as you continue along your path. This video not only explains the causes and effects of climate change, but also highlights the actions we can take to protect our environment and create a more sustainable future. As you watch, take note of the insights and examples presented, as they will guide you in making informed decisions and becoming more aware of the impact we can all make. I hope this helps you gain a clearer perspective and encourages you to stay engaged in the conversation about our planet’s well-being.
+    </p>
+</center>
+</div>
+
+<footer>
+    <div class="share-buttons">
+      <span class="label">Share:</span>
+
+      <a target="_blank"
+         href="https://www.facebook.com/sharer/sharer.php?u=https://your-website-link.com">
+         Facebook
+      </a>
+
+      <a target="_blank"
+         href="https://twitter.com/intent/tweet?url=https://your-website-link.com&text=Check%20this%20out!">
+         X
+      </a>
+
+      <a href="#" onclick="copyLink()">Copy Link</a>
+    </div>
+
+    <p class="description">
+      Planet Pulse is a student-led climate awareness project promoting environmental responsibility.
+    </p>
+
+    <p class="copyright">
+      © 2025 Planet Pulse. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function copyLink() {
+  navigator.clipboard.writeText(window.location.href);
+  alert("Link copied!");
+}
+</script>
+
+</body>
+</html>
+

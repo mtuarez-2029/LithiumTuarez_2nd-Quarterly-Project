@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Planet Pulse</title>
+    <meta charset="UTF-8">
+    <meta name="author1" content="Alveah_Lamostre">
+    <meta name="author2" content="(Garrick_Polinar)">
+    <meta name="author3" content="(Marielle_Tuarez)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Correct CSS path -->
+    <link rel="stylesheet" href="../css/homepage.css">
+</head>
+
+<body>
+
+<header>
+    <img class="logo" src="../images/transparentlogo.png" alt="Logo">  
+    <h1>The Heartbeat of Climate Awareness</h1>
+
+    <div class="header-right">
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button>Go</button>
+        </div>
+
+        <div class="dropdown">
+            <button onclick="toggleDropdown()" class="dropbtn">Sources ▼</button>
+
+            <div id="myDropdown" class="dropdown-content">
+                <a href="https://www.un.org/en/climatechange/what-is-climate-change" download>Source 1</a>
+                <a href="https://science.nasa.gov/climate-change/" download>Source 2</a>
+                <a href="https://www.ipcc.ch/report/ar6/wg1/" download>Source 3</a>
+                <a href="https://blog.geohoney.com/climate-change-reasons-which-show-humans-cause-it" download>Source 4</a>
+                <a href="https://sentientmedia.org/how-does-agriculture-cause-deforestation/" download>Source 5</a>
+                <a href="https://science.nasa.gov/climate-change/causes/" download>Source 6</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<script>
+function toggleDropdown() {
+    document.getElementById("myDropdown").classList.toggle("show");
+}
+
+window.onclick = function(e) {
+    if (!e.target.matches('.dropbtn')) {
+        document.querySelectorAll(".dropdown-content").forEach(dd => dd.classList.remove("show"));
+    }
+};
+</script>
+
+
+<nav class="breadcrumb">
+  <a class="blue" href="HomePage.html">Home</a> |
+  <a href="Introduction.html">What is Climate Change?</a> |
+  <a href="cf.html">Causes & Effects</a> |
+  <a href="myths.html">Myths & Hacks</a> |
+  <a href="Lastp.html">Action Center</a>
+</nav>
+
+<nav class="breadcrumb1">
+  <a href="HomePage.html">HOME</a> >
+  <a href="Introduction.html">SEE THE PULSE</a> >
+  <a href="Lastp.html">JOIN THE TEAM</a>
+</nav>
+
+
+<section class="hero">
+
+    <div class="hero-left">
+        <h1>Planet Pulse – The Heartbeat of Climate Awareness</h1>
+
+        <p class="subtitle">The Earth is changing fast. See it. Feel it. Understand it.</p>
+
+        <p class="intro-text">
+            Planet Pulse is a student-led climate awareness project that helps viewers understand Earth’s 
+            changing conditions. From real climate evidence to clear scientific explanations, Planet Pulse 
+            guides students through the causes, effects, myths, and actions connected to climate change.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="Introduction.html">See the Pulse</a>
+            <a href="Lastp.html">Join the Team</a>
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    <div class="share-buttons">
+      <span class="label">Share:</span>
+
+      <a target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https://your-website-link.com">Facebook</a>
+
+      <a target="_blank" href="https://twitter.com/intent/tweet?url=https://your-website-link.com">X</a>
+
+      <a href="#" onclick="copyLink()">Copy Link</a>
+    </div>
+
+    <p class="description">
+      Planet Pulse is a student-led climate awareness project promoting environmental responsibility.
+    </p>
+
+    <p class="copyright">
+      © 2025 Planet Pulse. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function copyLink() {
+    navigator.clipboard.writeText(window.location.href);
+    alert("Link copied!");
+}
+</script>
+
+</body>
+</html>

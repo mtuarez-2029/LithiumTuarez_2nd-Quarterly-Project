@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Planet Pulse</title>
+    <meta charset="UTF-8">
+    <meta name="author1" content="Alveah_Lamostre">
+    <meta name="author2" content="(Garrick_Polinar)">
+    <meta name="author3" content="(Marielle_Tuarez)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Correct CSS Path -->
+    <link rel="stylesheet" href="../css/Lastp.css">
+</head>
+
+<body>
+
+<header>
+    <img class="logo" src="../images/transparentlogo.png" alt="Logo">  
+    <h1>The Heartbeat of Climate Awareness</h1>
+
+    <div class="header-right">
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button>Go</button>
+        </div>
+
+        <div class="dropdown">
+            <button onclick="toggleDropdown()" class="dropbtn">Sources ▼</button>
+            <div id="myDropdown" class="dropdown-content">
+                <a href="https://www.un.org/en/climatechange/what-is-climate-change" download>Source 1</a>
+                <a href="https://science.nasa.gov/climate-change/" download>Source 2</a>
+                <a href="https://www.ipcc.ch/report/ar6/wg1/" download>Source 3</a>
+                <a href="https://blog.geohoney.com/climate-change-reasons-which-show-humans-cause-it" download>Source 4</a>
+                <a href="https://sentientmedia.org/how-does-agriculture-cause-deforestation/" download>Source 5</a>
+                <a href="https://science.nasa.gov/climate-change/causes/" download>Source 6</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<script>
+function toggleDropdown() {
+    document.getElementById("myDropdown").classList.toggle("show");
+}
+window.onclick = function(event) {
+    if (!event.target.matches('.dropbtn')) {
+        document.querySelectorAll(".dropdown-content").forEach(d => d.classList.remove('show'));
+    }
+}
+</script>
+
+<nav class="breadcrumb">
+  <a href="HomePage.html">Home</a>
+  <span>|</span>
+  <a href="Introduction.html">What is Climate Change?</a>
+  <span>|</span>
+  <a href="cf.html">Causes & Effects</a>
+  <span>|</span>
+  <a href="myths.html">Myths & Hacks</a>
+  <span>|</span>
+  <a class="blue" href="Lastp.html">Action Center</a>
+</nav>
+
+<section class="title-box">
+    <h1>ACT NOW: JOIN THE MOVEMENT</h1>
+    <p>Small actions create big change.</p>
+</section>
+
+<main class="content">
+
+    <article class="box">
+        <img src="../images/pledge.png">
+        <div class="overlay top-left">
+            <h2>PLEDGE</h2>
+            <p>“I pledge to reduce my carbon footprint, make mindful choices, and inspire others to protect the planet. Every choice I make keeps Earth’s pulse strong.”</p>
+        </div>
+    </article>
+
+    <article class="box">
+        <img src="../images/challenges.png">
+        <div class="overlay top-left">
+            <h2>CHALLENGES</h2>
+            <ul style="line-height:1.7; margin-top:10px;">
+                <li>Weekly Zero-Waste Challenge</li>
+                <li>No-Plastic Week</li>
+                <li>Meatless Monday</li>
+                <li>Save Energy Weekend</li>
+            </ul>
+        </div>
+    </article>
+
+    <article class="box getintouch">
+      <img src="../images/getintouchbox.png" alt="Get in touch">
+      <div class="overlay lowered">
+        <h2>GET IN TOUCH</h2>
+
+        <div class="contact-row">
+          <div class="contact-item">
+            <img src="../images/location.png">
+            <p>8600 Butuan City,<br>Philippines</p>
+          </div>
+
+          <div class="contact-item">
+            <img src="../images/mail.png">
+            <p>mtuarez2029<br>@crc.pshs.edu.ph</p>
+            <p>gpolinar2029<br>@crc.pshs.edu.ph</p>
+            <p>alamostre2029<br>@crc.pshs.edu.ph</p>
+          </div>
+
+          <div class="contact-item">
+            <img src="../images/call.png">
+            <p>+63 951 0320</p>
+          </div>
+        </div>
+
+        <p class="cta">SHARE A TIP, ART, OR A WIN.</p>
+      </div>
+    </article>
+
+</main>
+
+<footer>
+    <div class="share-buttons">
+      <span class="label">Share:</span>
+      <a target="_blank" href="https://www.facebook.com/sharer/sharer.php">Facebook</a>
+      <a target="_blank" href="https://twitter.com/intent/tweet">X</a>
+      <a href="#" onclick="copyLink()">Copy Link</a>
+    </div>
+
+    <p class="description">
+      Planet Pulse is a student-led climate awareness project promoting environmental responsibility.
+    </p>
+
+    <p class="copyright">
+      © 2025 Planet Pulse. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function copyLink() {
+  navigator.clipboard.writeText(window.location.href);
+  alert("Link copied!");
+}
+</script>
+
+</body>
+</html>
